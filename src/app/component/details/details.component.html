@@ -1,0 +1,75 @@
+<div class="container-fluid vh-100 d-flex align-items-center m-0" >
+  <div class="row w-100 justify-content-center m-0">
+    <div class="col-md-6">
+
+      <div class="card shadow-lg border-0 rounded-4">
+
+        <img [src]="product.image" class="card-img-top" style="max-height:250px; object-fit:cover;">
+
+        <div class="card-body text-center d-flex flex-column justify-content-between">
+
+          <div>
+            <h4 class="fw-bold mb-2">{{product.title}}</h4>
+            <h5 class="text-success fw-bold mb-2">₹ {{product.price}}</h5>
+          </div>
+
+          <div class="d-grid gap-2 mt-3">
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#order">Buy Now</button>
+
+
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-dark w-50" (click)="cartNow(product)">Cart</button>
+              <button class="btn btn-outline-danger w-50" (click)="wishlistNow(product)">Wishlist</button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="modal fade" id="order">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>place order</h2>
+        <button class="btn-close" data-bs-dismiss="modal">.</button>
+      </div>
+      <div class="modal-body">
+
+        <form action="">
+          <div class="form-group">
+            <label for="" class="form-label"> product Id</label>
+            <input type="text" class="form-control" [(ngModel)]="product.id" disabled placeholder="product Id" name="id">
+          </div>
+          <div class="form-group">
+            <label for="" class="form-label"> product name</label>
+            <input type="text" class="form-control" [(ngModel)]="product.title" disabled placeholder="product name" name="name">
+          </div>
+          <div class="form-group">
+            <label for="" class="form-label"> address</label>
+            <input type="text" class="form-control" [(ngModel)]="address" placeholder="address" name="address" required="">
+          </div>
+          <div class="form-group">
+            <label for="" class="form-label">phone</label>
+            <input type="number" class="form-control" [(ngModel)]="phone" placeholder="phone" name="phone" required="">
+          </div>
+          <div class="form-group">
+            <label for="" class="form-label">email</label>
+            <input type="text" class="form-control" [(ngModel)]="email" placeholder="email" name="email" required>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal" type="reset">Close</button>
+        <button class="btn btn-primary" (click)="placeorder()" type="submit" data-bs-dismiss="modal">submit</button>
+      </div>
+    </div>
+  </div>
+</div>

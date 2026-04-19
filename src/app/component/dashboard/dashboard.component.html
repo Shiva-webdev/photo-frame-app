@@ -1,0 +1,116 @@
+<!-- <div class="container-fluid">
+    <div class="row">
+        <div class="col-md-2" sidebar>
+            <div class="navbar navbar-dark bg-dark" style="height: 700px; padding: 10px;">
+                <ul class="navbar-nav">
+                    
+                    <li class="nav-item"><a routerLink="/dashboard/products" class="nav-link">products</a></li>
+                    <li class="nav-item"><a routerLink="/dashboard/cart" class="nav-link">cart<label class="badge bg-danger">{{len}}</label></a></li>
+                    <li class="nav-item"><a routerLink="/dashboard/orders" class="nav-link">orders</a></li>
+                    <li class="nav-item"><a routerLink="/dashboard/wishlist" class="nav-link">wishlist</a></li>
+                    <li class="nav-item"><a routerLink="" class="nav-link">Logout</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-10">
+            <router-outlet></router-outlet>
+        </div>
+</div>
+</div> -->
+
+
+<!-- <div class="container-fluid">
+  <div class="row">
+
+    <!- Sidebar -->
+    <!-- <div class="col-md-2 sidebar">
+      <div class="navbar navbar-dark bg-dark sidebar-inner">
+        <ul class="navbar-nav">
+
+          <li class="nav-item">
+            <a routerLink="/dashboard/products" class="nav-link">Products</a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/dashboard/cart" class="nav-link">
+              Cart <span class="badge bg-danger">{{len}}</span>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/dashboard/orders" class="nav-link">Orders</a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/dashboard/wishlist" class="nav-link">Wishlist</a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="" class="nav-link">Logout</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+
+    
+    <div class="col-md-10 main-content">
+      <router-outlet></router-outlet>
+    </div>
+
+  </div>
+</div>  -->
+
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- Sidebar -->
+    <div class="col-md-2 p-0">
+      <div class="sidebar">
+
+        <h4 class="logo">🖼️ FrameHub</h4>
+
+        <ul class="nav flex-column">
+
+          <li class="nav-item">
+            <a routerLink="/dashboard/products" class="nav-link">
+              <i class="bi bi-grid"></i> Products
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/dashboard/cart" class="nav-link">
+              <i class="bi bi-cart"></i> Cart
+              <span class="badge bg-danger">{{len}}</span>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/dashboard/orders" class="nav-link">
+              <i class="bi bi-bag"></i> Orders
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/dashboard/wishlist" class="nav-link">
+              <i class="bi bi-heart"></i> Wishlist
+            </a>
+          </li>
+
+          <li class="nav-item mt-4">
+            <a routerLink="" class="nav-link logout">
+              <i class="bi bi-box-arrow-right"></i> Logout
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div class="col-md-10 p-4">
+      <router-outlet></router-outlet>
+    </div>
+
+  </div>
+</div>

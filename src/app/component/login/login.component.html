@@ -1,0 +1,74 @@
+<!-- <div class="container">
+   <div class="row">
+    <div class="col-md-4"></div>
+    <div class="col-md-4">
+  <form action="" (ngSubmit)="checklogin()">
+    <div class="form-group">
+<label for="" class="form-label">user</label>
+<input type="text" class="form-control" name="uname" [(ngModel)]="username" required="" placeholder="username">
+    </div>
+    <div class="form-group">
+<label for="" class="form-label">password</label>
+<input type="password" class="form-control" name="pwd" [(ngModel)]="password" required="" placeholder="password">
+    </div>
+    <button class="btn btn-primary" type="submit">login</button>
+    <button class="btn btn-danger" type="reset">cancel</button>
+  </form>
+    </div>
+   </div>
+</div> -->
+
+<div class="login-wrapper">
+
+  <!-- 🔥 12 Floating Images -->
+  <img src="https://picsum.photos/300?1" class="floating img1">
+  <img src="https://picsum.photos/300?2" class="floating img2">
+  <img src="https://picsum.photos/300?3" class="floating img3">
+  <img src="https://picsum.photos/300?4" class="floating img4">
+  <img src="https://picsum.photos/300?5" class="floating img5">
+  <img src="https://picsum.photos/300?6" class="floating img6">
+
+  <img src="https://picsum.photos/300?7" class="floating img7">
+  <img src="https://picsum.photos/300?8" class="floating img8">
+  <img src="https://picsum.photos/300?9" class="floating img9">
+  <img src="https://picsum.photos/300?10" class="floating img10">
+  <img src="https://picsum.photos/300?11" class="floating img11">
+  <img src="https://picsum.photos/300?12" class="floating img12">
+
+  <!-- 🔥 Glow -->
+  <div class="glow"></div>
+
+  <!-- 🔥 Login Card -->
+  <div class="login-card">
+
+    <h2>📸 FrameCraft</h2>
+    <p class="tagline">Turn Moments into Memories</p>
+
+    <form (ngSubmit)="checklogin()">
+
+      <div class="input-group mb-3">
+        <span class="input-group-text">👤</span>
+        <input type="text" class="form-control input-box"
+          placeholder="Username"
+          [(ngModel)]="username"
+          name="username" required>
+      </div>
+
+      <div class="input-group mb-3">
+        <span class="input-group-text">🔒</span>
+        <input type="password" class="form-control input-box"
+          placeholder="Password"
+          [(ngModel)]="password"
+          name="password" required>
+      </div>
+
+      <div class="d-flex gap-2">
+        <button class="btn login-btn w-100" type="submit">🚀 Login</button>
+        <button class="btn cancel-btn w-100" type="button" (click)="cancel()">❌ Cancel</button>
+      </div>
+
+    </form>
+
+  </div>
+
+</div>

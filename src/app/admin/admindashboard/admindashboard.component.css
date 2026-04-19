@@ -1,0 +1,45 @@
+.admin-sidebar {
+  height: 100vh;
+  background: linear-gradient(180deg, #1f2937, #111827);
+  color: white;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #facc15;
+}
+
+.nav-link {
+  color: #d1d5db;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  background: #374151;
+  color: white;
+  transform: translateX(5px);
+}
+
+.nav-link i {
+  font-size: 18px;
+}
+
+.logout {
+  color: #f87171;
+}
+
+.logout:hover {
+  background: rgba(248, 113, 113, 0.2);
+}

@@ -1,0 +1,71 @@
+<div class="container-fluid p-0">
+
+  <!-- 🔥 Navbar -->
+  <nav class="navbar navbar-dark bg-dark px-4">
+    <span class="navbar-brand fs-4">📸 FrameCraft</span>
+
+  </nav>
+
+  <div class="container mt-4">
+
+    <!-- 🔥 Carousel -->
+    <div id="carouselExample" class="carousel slide mb-4" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active" data-bs-interval="2000">
+          <img src="https://artstreet.in/cdn/shop/products/3_0a3102b5-0daa-45a1-9ff7-814e9a24754d_763x700.jpg?v=1686315262" class="d-block w-100 slider-img">
+        </div>
+
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="https://printposters.in/public/uploads/canvas-prints/1712918211.jpg" class="d-block w-100 slider-img">
+        </div>
+
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" class="d-block w-100 slider-img">
+        </div>
+
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" class="d-block w-100 slider-img">
+        </div>
+
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a" class="d-block w-100 slider-img">
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+
+    </div>
+
+    <!-- 🔥 Frame Section -->
+    <h4 class="mb-3">✨ Explore Frames</h4>
+
+    <div class="row g-4">
+
+      <div class="col-md-4" *ngFor="let frame of frames">
+        <div class="card frame-card">
+
+          <img [src]="frame.image" class="frame-img">
+
+          <div class="card-body text-center">
+            <h5>{{frame.name}}</h5>
+            <p class="text-muted">₹{{frame.price}}</p>
+            <button class="btn btn-primary w-100">Book Now</button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

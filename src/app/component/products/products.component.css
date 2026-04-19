@@ -1,0 +1,84 @@
+.card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+/* 🔥 Card */
+.product-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* 🔥 Hover */
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* 🔥 Image container */
+.img-container {
+  overflow: hidden;
+}
+
+/* 🔥 Image */
+.product-img {
+  height: 220px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* 🔥 Zoom effect */
+.product-card:hover .product-img {
+  transform: scale(1.1);
+}
+
+/* 🔥 Title */
+.product-title {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* 🔥 Price */
+.price {
+  font-size: 16px;
+}
+
+/* 🔥 Old price */
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  margin-right: 8px;
+}
+
+/* 🔥 New price */
+.new-price {
+  color: #ff5722;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* 🔥 Discount Badge */
+.discount-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  color: white;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+/* 🔥 Button */
+.buy-btn {
+  border-radius: 10px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: #ff5722;
+  border-color: #ff5722;
+}

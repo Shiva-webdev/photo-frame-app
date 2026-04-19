@@ -1,0 +1,54 @@
+<div class="row">
+    <div class="col-md-4" *ngFor="let p of products" >
+       <div class="card" >
+         <div class="card-header" >
+          <h2 class="card-title">{{p.id}}</h2>
+          <img [src]="p.image" alt="" style="height: 200px; width: 200px;">
+          <h3 class="card-title">{{p.title}}</h3>
+         </div>
+         <div class="card-body">
+         <p>price:{{p.price}}</p>
+         </div>
+         <div class="card-footer">
+           <button class="btn btn-primary" (click)="deletenow(p.id)">Delete</button>
+           <button class="btn btn-warning updatemodel" data-bs-target="#updatemodel" data-bs-toggle="modal" (click)="updateNow(p)" >update</button>
+         </div>
+       </div>
+    </div>
+ </div>
+
+
+<div class="modal fade" id="updatemodel">
+    <div class="modal-dialog">
+      <div class="modal-content">
+      <div class="modal-header">
+        <h2>update product</h2>
+        <button class="btn-close" data-bs-dismiss="modal">.</button>
+      </div>
+     <div class="modal-body">
+       <form action="">
+        <div class="form-group">
+        <label for="" class="form-label" > id</label>
+     <input type="text" class="form-control" [(ngModel)]="dummy.id" placeholder="Enter product Name" name="id">
+      </div>
+      <div class="form-group">
+        <label for="" class="form-label"> image</label>
+     <input type="text" class="form-control" [(ngModel)]="dummy.image" placeholder="Enter product price" name="image" >
+      </div>
+      <div class="form-group">
+        <label for="" class="form-label"> title</label>
+     <input type="text" class="form-control"[(ngModel)]="dummy.title" placeholder="Enter product brand" name="title">
+      </div>
+      <div class="form-group">
+        <label for="" class="form-label">  price</label>
+     <input type="text" class="form-control" [(ngModel)]="dummy.price" placeholder="Enter product brand" name="price">
+      </div>
+       </form>
+     </div>
+   <div class="modal-footer">
+    <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-primary" (click)="updateproductnow()" data-bs-dismiss="modal">Save</button>
+   </div>
+   </div>
+    </div>
+</div>

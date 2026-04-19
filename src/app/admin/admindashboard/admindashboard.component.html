@@ -1,0 +1,79 @@
+
+<!-- <div class="container-fluid">
+    <div class="row">
+        <div class="col-md-2">
+            <div class="navbar navbar-dark bg-dark" style="height: 700px; padding: 10px;">
+                <ul class="navbar-nav">
+                    
+                    <li class="nav-item"><a routerLink="/admindashboard/viewproducts" class="nav-link">viewproducts</a></li>
+                    <li class="nav-item"><a routerLink="/admindashboard/updateproducts" class="nav-link">updateproducts<label class="badge bg-danger"> </label></a></li>
+                    <li class="nav-item"><a routerLink="/admindashboard/vieworders" class="nav-link">vieworders</a></li>
+                    <li class="nav-item"><a routerLink="/admindashboard/addproduct" class="nav-link">addproduct</a></li>
+                    <li class="nav-item"><a routerLink="" class="nav-link">Logout</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-10">
+            <router-outlet></router-outlet>
+        </div>
+</div>
+</div> -->
+
+
+
+
+
+
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- Sidebar -->
+    <div class="col-md-2 p-0">
+      <div class="admin-sidebar">
+
+        <h4 class="logo">🛠️ Admin Panel</h4>
+
+        <ul class="nav flex-column">
+
+          <li class="nav-item">
+            <a routerLink="/admindashboard/viewproducts" class="nav-link">
+              <i class="bi bi-images"></i> View Products
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/admindashboard/updateproducts" class="nav-link">
+              <i class="bi bi-pencil-square"></i> Update Products
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/admindashboard/vieworders" class="nav-link">
+              <i class="bi bi-bag-check"></i> View Orders
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/admindashboard/addproduct" class="nav-link">
+              <i class="bi bi-plus-circle"></i> Add Product
+            </a>
+          </li>
+
+          <li class="nav-item mt-4">
+            <a routerLink="" class="nav-link logout">
+              <i class="bi bi-box-arrow-right"></i> Logout
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div class="col-md-10 p-4">
+      <router-outlet></router-outlet>
+    </div>
+
+  </div>
+</div>

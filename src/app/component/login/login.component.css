@@ -1,0 +1,140 @@
+/* 🔥 Background */
+.login-wrapper {
+  height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🔥 Floating Images */
+.floating {
+  position: absolute;
+  width: 180px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 20px;
+  opacity: 0.9;
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+
+  animation: float 6s infinite ease-in-out;
+  transition: transform 0.4s, box-shadow 0.4s, z-index 0.2s;
+  transform-origin: center;
+}
+
+/* Positions */
+.img1 { top: 5%; left: 5%; }
+.img2 { top: 20%; left: 15%; animation-delay: 1s; }
+.img3 { bottom: 10%; left: 10%; animation-delay: 2s; }
+.img4 { top: 10%; right: 5%; animation-delay: 3s; }
+.img5 { bottom: 15%; right: 10%; animation-delay: 4s; }
+.img6 { top: 50%; right: 20%; animation-delay: 5s; }
+
+.img7 { top: 40%; left: 5%; animation-delay: 1.5s; }
+.img8 { bottom: 5%; left: 30%; animation-delay: 2.5s; }
+.img9 { top: 60%; left: 40%; animation-delay: 3.5s; }
+.img10 { top: 5%; right: 25%; animation-delay: 1.8s; }
+.img11 { bottom: 25%; right: 30%; animation-delay: 2.8s; }
+.img12 { top: 70%; right: 10%; animation-delay: 3.8s; }
+
+/* Animation */
+@keyframes float {
+  0%,100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-25px) rotate(3deg); }
+}
+
+/* 🔥 Hover (Desktop) */
+.floating:hover {
+  transform: scale(1.25) rotate(3deg);
+  z-index: 10;
+  box-shadow: 
+    0 25px 60px rgba(0,0,0,0.8),
+    0 0 20px rgba(255,150,100,0.8);
+}
+
+/* 🔥 Touch (Mobile) */
+.floating:active {
+  transform: scale(1.2);
+  z-index: 10;
+}
+
+
+
+
+.floating:hover {
+  filter: blur(0) !important;
+}
+
+/* 🔥 Glow */
+.glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, #ff7e5f, transparent);
+  filter: blur(150px);
+  animation: glowMove 10s infinite alternate;
+}
+
+@keyframes glowMove {
+  0% { transform: translate(-150px, -150px); }
+  100% { transform: translate(150px, 150px); }
+}
+
+/* 🔥 Login Card */
+.login-card {
+  position: relative;
+  width: 400px;
+  padding: 35px;
+  border-radius: 25px;
+  text-align: center;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(25px);
+  box-shadow: 0 25px 80px rgba(0,0,0,0.7),
+              inset 0 0 20px rgba(255,255,255,0.15);
+  transform: perspective(1200px) rotateX(6deg);
+  transition: 0.4s;
+  color: white;
+}
+
+.login-card:hover {
+  transform: perspective(1200px) rotateX(0deg) scale(1.07);
+}
+
+/* Inputs */
+.input-group-text {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: white;
+}
+
+.input-box {
+  background: rgba(255,255,255,0.15);
+  border: none;
+  color: white;
+}
+
+/* Buttons */
+.login-btn {
+  background: linear-gradient(45deg, #ff7e5f, #feb47b);
+  border: none;
+  border-radius: 12px;
+  color: white;
+}
+
+.login-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px rgba(255,150,100,1);
+}
+
+.cancel-btn {
+  background: rgba(255,255,255,0.1);
+  border-radius: 12px;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background: rgba(255,255,255,0.25);
+}
